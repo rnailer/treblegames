@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treble Games — AI-built games and apps, finished by hand</title>
+<meta name="description" content="Treble Games Limited is an independent studio in Dublin, Ireland building games and apps with AI — idea to working prototype in days, then finished by hand. Also trading as 333 Games.">
+<meta property="og:title" content="Treble Games — AI-built games and apps, finished by hand">
+<meta property="og:description" content="Treble Games Limited is an independent studio in Dublin, Ireland building games and apps with AI. Also trading as 333 Games.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://treblegames.ie/">
+<meta property="og:image" content="https://treblegames.ie/assets/og-treble.png"><meta property="og:image:width" content="2400"><meta property="og:image:height" content="1260">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Treble Games — AI-built games and apps, finished by hand"><meta name="twitter:description" content="Treble Games Limited is an independent studio in Dublin, Ireland building games and apps with AI. Also trading as 333 Games."><meta name="twitter:image" content="https://treblegames.ie/assets/og-treble.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="canonical" href="https://treblegames.ie/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0B;--paper:#F6F3EC;--dim:#8C877C;--line:#26241F;--orange:#FF6A2B;--yellow:#FFE94B;--font-display:"Helvetica Neue",Helvetica,Arial,sans-serif;--font-mono:"JetBrains Mono","IBM Plex Mono",Menlo,monospace;--pad:clamp(20px,5vw,64px);--rule:1px solid var(--line)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--font-display);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--orange)}
+.mono{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+header{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.86);backdrop-filter:blur(8px);border-bottom:var(--rule)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{height:18px;width:auto;display:block}
+.brand span{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;text-transform:lowercase}
+.navlinks{display:flex;gap:clamp(14px,3vw,32px);font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:lowercase}
+.hero{padding:clamp(56px,12vw,140px) 0 clamp(40px,7vw,80px);border-bottom:var(--rule)}
+.hero-mark{color:var(--paper)}
+.hero-mark svg{width:clamp(96px,18vw,176px);height:auto;display:block}
+h1{margin:clamp(28px,5vw,56px) 0 0;font-size:clamp(3rem,13vw,10rem);line-height:.86;letter-spacing:-.045em;font-weight:700}
+h1 em{display:block;font-style:normal;color:var(--orange)}
+.hero-foot{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:baseline;margin-top:clamp(28px,5vw,56px);padding-top:20px;border-top:var(--rule)}
+.tag{font-size:clamp(1rem,2.2vw,1.375rem);letter-spacing:-.01em;max-width:34ch;margin:0}
+section{border-bottom:var(--rule);padding:clamp(44px,8vw,104px) 0}
+.sec-label{display:block;margin-bottom:clamp(20px,4vw,40px)}
+h2{margin:0;font-size:clamp(2.25rem,7vw,5rem);line-height:.92;letter-spacing:-.04em;font-weight:700;max-width:16ch}
+.work{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:var(--rule);margin-top:clamp(28px,5vw,56px)}
+.card{background:var(--ink);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:18px;transition:background .2s}
+.card:hover{background:#121210}
+.cover{aspect-ratio:16/10;background:#151513;border:var(--rule);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.card-meta{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.status{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--paper);border-radius:999px;color:var(--paper)}
+.status.soon{border-color:var(--dim);color:var(--dim)}
+.card h3{margin:0;font-size:clamp(1.75rem,4vw,2.75rem);line-height:1;letter-spacing:-.035em;font-weight:700}
+.card p{margin:0;color:#B9B4A9;max-width:38ch}
+.card .go{margin-top:auto;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.two{display:grid;grid-template-columns:1fr;gap:clamp(24px,4vw,48px);align-items:start}
+.body-lg{font-size:clamp(1rem,1.6vw,1.1875rem);color:#C7C2B7;max-width:56ch}
+.body-lg strong{color:var(--paper);font-weight:600}
+.flow{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+.flow span{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);border:var(--rule);border-radius:999px;padding:6px 12px}
+.legal{margin-top:clamp(28px,5vw,56px);border:var(--rule);background:#101010}
+.legal dl{margin:0;display:grid;grid-template-columns:1fr}
+.legal .row{display:grid;grid-template-columns:1fr;gap:4px;padding:18px clamp(18px,3vw,28px);border-bottom:var(--rule)}
+.legal .row:last-child{border-bottom:0}
+.legal dt{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.legal dd{margin:0;font-size:clamp(1rem,1.5vw,1.125rem);line-height:1.45;color:var(--paper)}
+.legal dd a{text-decoration:underline;text-underline-offset:3px}
+.legal .fill{color:var(--yellow)}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:clamp(24px,4vw,40px)}
+.contact-links a{font-size:clamp(1.125rem,2.6vw,1.75rem);letter-spacing:-.02em;border-bottom:1px solid var(--line);padding-bottom:4px}
+.contact-links a:hover{border-color:var(--orange)}
+footer{padding:28px 0 40px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between;align-items:center}
+.foot svg{height:14px;width:auto;display:block;color:var(--dim)}
+@media(min-width:760px){.work{grid-template-columns:1fr 1fr}.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.legal .row{grid-template-columns:200px 1fr;gap:24px;align-items:baseline}}
+</style></head>
+<body id="top">
+<header><div class="wrap nav">
+<a class="brand" href="#top"><svg viewBox="0 0 124 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="12"><path d="M6 8H54"/><path d="M30 8V52"/><path d="M104 17.4A22 22 0 1 0 104 42.6L104 30L88 30"/></g></svg><span>treble games</span></a>
+<nav class="navlinks"><a href="#work">work</a><a href="#about">about</a><a href="#company">company</a><a href="#contact">contact</a></nav>
+</div></header>
+
+<div class="wrap">
+<section class="hero" style="border-bottom:0">
+<div class="hero-mark"><svg viewBox="0 0 124 60" role="img" aria-label="Treble Games"><g fill="none" stroke="currentColor" stroke-width="12"><path d="M6 8H54"/><path d="M30 8V52"/><path d="M104 17.4A22 22 0 1 0 104 42.6L104 30L88 30"/></g></svg></div>
+<h1>Games &amp; Apps<em>AI-Built</em></h1>
+<div class="hero-foot">
+<p class="tag">built with AI, finished by hand.</p>
+<p class="mono" style="margin:0">Treble Games Limited — Dublin, Ireland</p>
+</div>
+</section>
+
+<section id="work">
+<span class="sec-label mono">01 / the work</span>
+<h2>two games, so far.</h2>
+<div class="work">
+<a class="card" href="https://www.3letterdaily.com/" target="_blank" rel="noopener">
+<div class="cover"><img src="assets/og-3ld.png" alt="3 Letter Daily cover"></div>
+<div class="card-meta"><span class="mono">01 / 2026</span><span class="status">out now</span></div>
+<h3>3 Letter Daily</h3>
+<p>A daily three-letter word game. Design + code.</p>
+<span class="go">view ↗</span>
+</a>
+<a class="card" href="https://sonarchy.com/" target="_blank" rel="noopener">
+<div class="cover"><img src="assets/og-sonarchy.png" alt="Sonarchy cover"></div>
+<div class="card-meta"><span class="mono">02 / 2026</span><span class="status soon">coming soon</span></div>
+<h3>Sonarchy</h3>
+<p>The music category game that slaps. Design + code.</p>
+<span class="go">view ↗</span>
+</a>
+</div>
+</section>
+
+<section id="about">
+<span class="sec-label mono">02 / about</span>
+<div class="two">
+<h2>built with AI, finished by hand.</h2>
+<div>
+<p class="body-lg">Treble Games is a studio building games and apps with AI. we use it to move from idea to working prototype in days, not months — then sweat the details by hand until it's something worth putting your name on. abandoned is worse than imperfect, so we finish what we start.</p>
+<p class="body-lg"><strong>Treble Games also trades as 333 Games.</strong></p>
+<div class="flow"><span>jam</span><span>prototype</span><span>build</span><span>ship</span></div>
+</div>
+</div>
+</section>
+
+<section id="company">
+<span class="sec-label mono">03 / company</span>
+<h2>the legal bit.</h2>
+<div class="legal"><dl>
+<div class="row"><dt>Legal name</dt><dd>Treble Games Limited</dd></div>
+<div class="row"><dt>Registration</dt><dd>Registered in Ireland, Company Registration Office (CRO) no. 816872</dd></div>
+<div class="row"><dt>Registered office</dt><dd>25 St Clements Road, Dublin, D09 P2W6, Ireland</dd></div>
+<div class="row"><dt>Contact</dt><dd><a href="mailto:hello@treblegames.ie">hello@treblegames.ie</a></dd></div>
+<div class="row"><dt>Trading as</dt><dd>333 Games</dd></div>
+</dl></div>
+</section>
+
+<section id="contact">
+<span class="sec-label mono">have a project?</span>
+<h2>let's make something.</h2>
+<div class="contact-links">
+<a href="mailto:hello@treblegames.ie">hello@treblegames.ie →</a>
+<a href="https://www.linkedin.com/company/333games" target="_blank" rel="noopener">linkedin ↗</a>
+</div>
+</section>
+
+<footer><div class="foot">
+<span class="mono">v 0.1 / Dublin, Ireland</span>
+<svg viewBox="0 0 124 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="12"><path d="M6 8H54"/><path d="M30 8V52"/><path d="M104 17.4A22 22 0 1 0 104 42.6L104 30L88 30"/></g></svg>
+<span class="mono">© Treble Games Limited — made with love + caffeine</span>
+</div></footer>
+</div>
+</body></html>
